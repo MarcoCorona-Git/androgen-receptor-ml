@@ -1,7 +1,7 @@
 # androgen-receptor-ml
 Machine learning classification of androgen receptor binders using Random Forest, cross-validation and class balancing strategies.
 
-# 🧬 Classification of Androgen Receptor Binders Using Random Forest
+# Classification of Androgen Receptor Binders Using Random Forest
 
 ---
 
@@ -12,15 +12,13 @@ Machine learning classification of androgen receptor binders using Random Forest
 
 ---
 
-## 📖 Project Overview
+## Project Overview
 
-This project investigates the prediction of **androgen receptor (AR) binding** using machine learning models trained on molecular descriptor data.
-
-The objective is to reproduce and analyze parts of:
+This project investigates the prediction of **androgen receptor (AR) binding** using machine learning models trained on molecular descriptor data. The objective is to reproduce and analyze parts of:
 
 > Grisoni et al., *Machine Learning Consensus To Predict the Binding to the Androgen Receptor within the CoMPARA Project*, J. Chem. Inf. Model., 2019.
 
-### 🎯 Main Focus
+The main focus is on:
 
 - Random Forest classification  
 - Handling class imbalance  
@@ -29,7 +27,7 @@ The objective is to reproduce and analyze parts of:
 
 ---
 
-## 🗂 Dataset
+## Dataset
 
 **Source:** UCI Machine Learning Repository  
 **Dataset:** QSAR Androgen Receptor Dataset  
@@ -41,20 +39,18 @@ The objective is to reproduce and analyze parts of:
 
 ---
 
-## ⚙️ Methods
-
-### 🔹 Data Processing
+## Methods used: 
 
 - Parsing molecular descriptor strings  
 - Feature matrix construction (`X`)  
 - Target extraction (`y`)  
 - Stratified 75/25 train–test split  
 
-### 🔹 Model
+###  Model
 
 - `RandomForestClassifier` (Scikit-learn)
 
-### 🔹 Evaluation Metrics
+###  Evaluation Metrics
 
 - Accuracy  
 - Sensitivity (Recall for binders)  
@@ -64,17 +60,15 @@ The objective is to reproduce and analyze parts of:
 
 ---
 
-## ⚖️ Handling Class Imbalance
+For handling class imbalance, two strategies were compared:
 
-Two strategies were compared:
-
-### 1️⃣ Original Unbalanced Dataset
+###  Original Unbalanced Dataset
 
 - Very high training accuracy  
 - Poor sensitivity for minority class  
 - Strong bias toward majority class  
 
-### 2️⃣ Manual Undersampling
+###  Manual Undersampling
 
 - Balanced sensitivity and specificity  
 - Improved detection of binders  
@@ -83,26 +77,16 @@ Two strategies were compared:
 
 ---
 
-## 📊 Key Insights
+## (Partial) Conclusions
 
 - Accuracy alone is misleading in imbalanced datasets.  
 - Sensitivity is critical in toxicological risk prediction.  
 - Undersampling improves minority detection but discards valuable data.  
-- Cross-validation improves parameter selection but does not fully eliminate imbalance bias.  
+- Cross-validation improves parameter selection but does not fully eliminate imbalance bias.
 
 ---
 
-## 🛠 Technologies Used
-
-- Python  
-- Pandas  
-- NumPy  
-- Scikit-learn  
-- Matplotlib  
-
----
-
-## 🚀 How to Run
+## How to Run
 
 ```bash
 pip install -r requirements.txt
